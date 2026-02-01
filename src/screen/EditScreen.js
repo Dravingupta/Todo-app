@@ -27,7 +27,6 @@ const EditScreen = ({ navigation, route }) => {
         try {
             setLoading(true);
             await updateTask(task._id, title, detail);
-            Alert.alert('Success', 'Task updated successfully');
             navigation.goBack();
         } catch (error) {
             Alert.alert('Error', error.message);

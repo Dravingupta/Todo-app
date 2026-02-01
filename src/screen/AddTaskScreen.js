@@ -26,7 +26,6 @@ const AddTaskScreen = ({ navigation }) => {
         try {
             setLoading(true);
             await createTask(title, detail);
-            Alert.alert('Success', 'Task created successfully');
             navigation.goBack();
         } catch (error) {
             Alert.alert('Error', error.message);

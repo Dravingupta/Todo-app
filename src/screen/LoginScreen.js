@@ -29,7 +29,6 @@ const LoginScreen = ({ navigation }) => {
             setLoading(true);
             const data = await loginUser(username, password);
             await AsyncStorage.setItem('token', data.token);
-            alert('Logged in successfully');
             navigation.replace('HomeScreen');
         }
         catch (error) {
